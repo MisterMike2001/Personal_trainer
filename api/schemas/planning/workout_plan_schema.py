@@ -13,7 +13,8 @@ class GetWorkoutPlan(WorkoutPlanBase):
     create_dt: datetime
 
 class CreateWorkoutPlan(WorkoutPlanBase):
-    pass
+    user_id: int | None = None
 
 class UpdateWorkoutPlan(WorkoutPlanBase):
+    user_id: int | None = None
     id: int

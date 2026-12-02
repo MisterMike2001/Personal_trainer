@@ -1,10 +1,10 @@
 from pydantic import BaseModel
-from datetime import datetime
+from datetime import date, datetime
 
 class UserProfileBase(BaseModel):
     user_id : int
-    gender:str
-    date_of_birth: datetime
+    gender:str | None
+    date_of_birth: date | None
     height:float
 
 
@@ -13,7 +13,7 @@ class GetUserProfile(UserProfileBase):
     create_dt: datetime
 
 class CreateUserProfile(UserProfileBase):
-    pass
+    user_id: int | None = None
 
 class UpdateUserProfile(UserProfileBase):
-    pass
+    user_id: int | None = None

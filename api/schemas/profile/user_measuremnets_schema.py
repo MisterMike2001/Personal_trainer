@@ -3,13 +3,13 @@ from datetime import datetime
 
 class UserMeasurementsBase(BaseModel):
     user_id : int
-    chest: float
-    waist:float
-    hips:float
-    shoulders: float
-    arms: float
-    thighs:float
-    calves:float
+    chest: float | None
+    waist:float | None
+    hips:float | None
+    shoulders: float | None
+    arms: float | None
+    thighs:float | None
+    calves:float | None
 
 
 class GetUserMeasurements(UserMeasurementsBase):
@@ -18,7 +18,7 @@ class GetUserMeasurements(UserMeasurementsBase):
     create_dt: datetime
 
 class CreateUserMeasurements(UserMeasurementsBase):
-    pass
+    user_id: int | None = None
 
 class UpdateUserMeasurements(UserMeasurementsBase):
     pass

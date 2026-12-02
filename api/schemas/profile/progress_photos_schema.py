@@ -11,11 +11,11 @@ class ProgressPhotosBase(BaseModel):
 
 class GetProgressPhotos(ProgressPhotosBase):
     id :int
-    recorded_dt : datetime
+    recorded_dt : datetime | None
     create_dt : datetime
 
 class CreateProgessPhotos(ProgressPhotosBase):
-    pass
+    user_id: int | None = None
 
 class UpdateProgressPhotos(ProgressPhotosBase):
     pass

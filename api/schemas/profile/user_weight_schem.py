@@ -12,8 +12,7 @@ class GetUserWeight(UserWeightBase):
     create_dt:datetime
 
 class CreateUserWeight(UserWeightBase):
-    pass
+    user_id: int | None = None
 
 class UpdateUserWeight(UserWeightBase):
     pass
-
